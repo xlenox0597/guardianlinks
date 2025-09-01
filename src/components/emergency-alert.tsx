@@ -1,7 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useFormState } from 'react-dom';
+import { useEffect, useActionState } from 'react';
 import {
   AlertDialog,
   AlertDialogAction,
@@ -24,7 +23,7 @@ const initialState = {
 };
 
 export function EmergencyAlert() {
-  const [state, formAction] = useFormState(triggerEmergencyAlert, initialState);
+  const [state, formAction] = useActionState(triggerEmergencyAlert, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
