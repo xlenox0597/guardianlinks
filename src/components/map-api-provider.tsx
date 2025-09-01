@@ -33,7 +33,7 @@ export function MapApiProvider({ children }: { children: ReactNode }) {
               <code>NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=your_api_key_here</code>
             </pre>
             <p className="mt-4 text-sm text-muted-foreground">
-              Make sure you have the "Maps JavaScript API" enabled for your key in the Google Cloud Console.
+              Make sure you have the &quot;Maps JavaScript API&quot; enabled for your key and that billing is enabled for your Google Cloud project. If you see an &quot;Oops! Something went wrong&quot; message on the map, check the developer console for specific errors like `BillingNotEnabledMapError`.
             </p>
           </CardContent>
         </Card>
